@@ -1,0 +1,15 @@
+{
+  "gadgets": [
+    {
+      "id": "1",
+      "name": "book",
+      "price": "5"
+    },
+    {
+      "id": "2",
+      "name": "us",
+      "price": "4"
+    }
+  ],
+  "cart": []
+}
