@@ -6,7 +6,7 @@ const router = Router();
 
 router.get('/', getCart);
 router.post('/', addToCart);
-router.delete('/', RemoveFromCart);
-router.patch('/',updateCartItem);
+router.delete('/:id', RemoveFromCart);
+router.patch('/:id',updateCartItem);
 
 export default router
