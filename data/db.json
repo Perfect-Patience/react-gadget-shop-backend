@@ -52,7 +52,7 @@
       "review": 4.3,
       "numberOfReviews": 820,
       "price": 49.95,
-      "inCart": true,
+      "inCart": false,
       "features": [
         "Pure Bass Sound",
         "Up to 40 hours battery life",
@@ -110,14 +110,6 @@
     }
   ],
   "cart": [
-    {
-      "id": "4",
-      "quantity": 4,
-      "price": 49.95,
-      "total": "199.80",
-      "image": "src/assets/headset2.jpg",
-      "name": "JBL Tune 510BT Wireless Headphones",
-      "instock": true
-    }
+    
   ]
 }
