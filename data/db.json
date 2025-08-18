@@ -3,7 +3,7 @@
     {
       "id": "1",
       "name": "Sony WH-1000XM5",
-      "image": "src/assets/headset1.jpg",
+      "image": "/headset1.jpg",
       "review": 4.7,
       "numberOfReviews": 1350,
       "price": 349.99,
@@ -18,7 +18,7 @@
     {
       "id": "2",
       "name": "Apple AirPods Pro (2nd Gen)",
-      "image": "src/assets/airpods2.jpg",
+      "image": "/airpods2.jpg",
       "review": 4.5,
       "numberOfReviews": 2895,
       "price": 249,
@@ -33,7 +33,7 @@
     {
       "id": "3",
       "name": "Bose QuietComfort Ultra Earbuds",
-      "image": "src/assets/earbuds1.jpg",
+      "image": "/earbuds1.jpg",
       "review": 4.6,
       "numberOfReviews": 1675,
       "price": 299,
@@ -48,7 +48,7 @@
     {
       "id": "4",
       "name": "JBL Tune 510BT Wireless Headphones",
-      "image": "src/assets/headset2.jpg",
+      "image": "/headset2.jpg",
       "review": 4.3,
       "numberOfReviews": 820,
       "price": 49.95,
@@ -63,7 +63,7 @@
     {
       "id": "5",
       "name": "Anker Soundcore Life P3",
-      "image": "src/assets/headset5.jpg",
+      "image": "/headset5.jpg",
       "review": 4.4,
       "numberOfReviews": 1940,
       "price": 79.99,
@@ -78,7 +78,7 @@
     {
       "id": "6",
       "name": "Sennheiser HD 450BT",
-      "image": "src/assets/airpods3.jpg",
+      "image": "/airpods3.jpg",
       "review": 4.5,
       "numberOfReviews": 1020,
       "price": 129.95,
@@ -93,7 +93,7 @@
     {
       "id": "7829",
       "name": "Sony WH-1000XM5",
-      "image": "src/assets/headset4.jpg",
+      "image": "/headset4.jpg",
       "review": 4.5,
       "numberOfReviews": 1020,
       "price": 349.99,
